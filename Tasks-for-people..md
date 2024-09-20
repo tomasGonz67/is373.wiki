@@ -1,11 +1,11 @@
 # Valeria 
--Images
--Containerization
--WSL
--Summaries
--Containerization vs Virtualization
-(Helped with overall structure)
+-Images <br>
+-Containerization <br>
+-WSL <br>
+-Summaries <br>
+-Containerization vs Virtualization <br>
+(Helped with overall structure) 
 
 # Xavier
--Kubernetes vs Docker
+-Kubernetes vs Docker <br>
 -Kernel
