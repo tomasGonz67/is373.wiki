@@ -3,6 +3,7 @@
 -Containerization
 -WSL
 -Summaries
+-Containerization vs Virtualization
 (Helped with overall structure)
 
 # Xavier
