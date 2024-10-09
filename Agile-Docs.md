@@ -40,8 +40,4 @@ As a user, Michelle wants a "Forgot Password" option so she can recover access t
 Password reset process with email verification.
 #### Acceptance Criteria
 Forgot Password option sends an email with a reset link. The reset link expires after 24 hours. New password must meet the same criteria as the initial registration
-here's the code so you can just copy and paste it 🙂
-﻿
-vvh
-valvh_604.
  
