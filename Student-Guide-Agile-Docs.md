@@ -66,8 +66,9 @@ As a new/returning, I want to be able access Kubernetes vs Docker article
 
 ## Epic - Docker
 As a user, I want to be able access Docker article 
-Story 1
-Acceptance Criteria:
-Story 2
-Acceptance Criteria:
+### Story 1
+### Acceptance Criteria:
+
+### Story 2
+### Acceptance Criteria:
 
