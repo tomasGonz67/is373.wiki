@@ -1,3 +1,6 @@
+Initiatives
+Login and registration: This initiative aims to create a user-friendly and secure login and registration system to access AI-related content for different types of users.
+
 Epic 1 - Registration
 User Story 1
 As a new user, Vincent needs a registration form with fields for his email, name, and password so he can create an account.
