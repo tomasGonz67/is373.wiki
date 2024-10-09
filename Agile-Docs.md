@@ -1,7 +1,8 @@
 # Initiatives
 Login and registration: This initiative aims to create a user-friendly and secure login and registration system to access AI-related content for different types of users.
 
-## Epic 1 - Registration
+## Epic 1 - Registration 
+This epic focuses on making the registration features that users require to seamlessly register an account in an intuitive and user-friendly way.
 
 ### User Story 1
 As a new user, Vincent needs a registration form with fields for his email, name, and password so he can create an account.
@@ -25,6 +26,7 @@ Real-time error prompts for incomplete or incorrect fields.
 Real-time validation for all fields with appropriate error messages (e.g., "Invalid email format"). Error messages disappear when the field is corrected. Submission is blocked until all errors are resolved.
 
 ## Epic 2: Login
+This epic focuses on the login features that users need to securely and effectively log into their accounts.
 ### User Story 1
 As a returning, Emily needs a login screen where she can enter her email and password to access her account.
 #### Feature
