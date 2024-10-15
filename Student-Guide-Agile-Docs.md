@@ -8,7 +8,7 @@ As beginner to cloud computing user, student wants to be able to access or visua
 
 ## 1.1 Epic 1 - Kernel + Acceptance Criteria
 As a new/returning user, student wants to be able access Kernel article 
-### 1.1.1 User Story 1:
+### 1.1.1 User Story 1 (https://github.com/tomasGonz67/is373/issues/19#issue-2590049683):
 As a user, student wants to be able to find the Kernel article from the home page.
 ### Acceptance Criteria
 In the home page, top main bar, article titles appear as links that will redirect user to chosen Kernel article. 
