@@ -3,10 +3,10 @@
 ## Persona
 NJIT Freshman College Student. Passionate about computer cloud, but he/she does not know from where to start. 
 
-##1.0 Initiative + Acceptance Criteria
+## 1.0 Initiative + Acceptance Criteria
 As beginner to cloud computing user, student wants to be able to access or visualize the beginner's student guide on how to use kernel, containerization, virtualization, VMs vs Baremetal, Containerization vs Virtualization, WSL, Kubernetes vs Docker, and Docker.
 
-##1.1 Epic 1 - Kernel + Acceptance Criteria
+## 1.1 Epic 1 - Kernel + Acceptance Criteria
 As a new/returning user, student wants to be able access Kernel article 
 ### 1.1.1 User Story 1:
 As a user, student wants to be able to find the Kernel article from the home page.
