@@ -110,9 +110,8 @@ As a user, student wants to bookmark the Docker article for later access.
 A bookmark button is available on the article page, allowing student to save the article for future reading. 
 
 ### 1.8.2 User Story 2:
-As a user, student wants to receive notifications when the Docker article is updated.
+As a user, student wants to see a last updated section of the docker article page, so I can know when the article was modified. 
 ### Acceptance Criteria:
-An "Email updates" or "subscribe" button is available on the Docker article page.
-Students can enter their email address to subscribe to updates.
-When article is updated, subscribed students receive an email notification with a summary of changes. 
+A 'last updated' section is displayed at the end of the docker article.
+the section shows the date of the most recent update (e.g., 'last updated: October 2024')
 
