@@ -9,24 +9,24 @@ As beginner to cloud computing user, student wants to be able to access or visua
 Initiative Criteria: Stories from users below will get tested by playwright in order to ensure automated process works properly and features work along with it in order from github actions to get properly deployed. 
 
 ## 1.1 Epic 1 - Kernel + Acceptance Criteria
-As a new/returning user, student wants to be able access Kernel article 
+As a new/returning user, student wants to be able access Kernel article from the recent posts  
 ### 1.1.1 User Story 1 (https://github.com/tomasGonz67/is373/issues/19#issue-2590049683):
-As a user, student wants to be able to find the Kernel article from the recent posts.
+As a user, student wants to be able to find the Kernel article from the home page.
 ### Acceptance Criteria
-In the home page, left side section 'recent posts', article will display link that will redirect user to chosen Kernel article. 
+In the home page, left side bar titled 'recent posts', article titles appear as links that will redirect user to chosen Kernel article. 
 
 ### 1.1.2 User Story 2:
-As a user, student wants to be able to see next link article suggested at the end of the kernel article.
+As a user, student wants to be able to access last and upcoming article viewed 
 ### Acceptance Criteria:
-At the end of the Kernel article, a link with the next article name such as "containerization" or "virtualization" will display at the end of it.
+At the end of the pages, a link with the next article name such as "containerization" or "virtualization" will display at the end of it.
 
 ## 1.2 Epic 2 - Containerization + Acceptance Criteria
 As a user, student wants to be able access Containerization article 
 ### 1.2.1 User Story 1:
-As a user, I want to be able to find the Containerization article from the top main bar. 
+As a user, I want to be able to find the share the article on social media
 ### Acceptance Criteria:
-The top bar on every page lists all article titles, including Containerization. 
-Clicking Containerization redirects the student to the Containerization article.
+a 'share' button located at the end of each article will display 
+<a> link works properly and redirects user to chosen social media 
 
 ### 1.2.2 User Story 2:
 As a user, student wants to see the article content organized with proper headings.
@@ -36,10 +36,9 @@ The Containerization article is broken into sections using H2 and H3 headings fo
 ## 1.3 Epic 3 - Virtualization, VMs vs Baremetal, Containerization vs Virtualization + Acceptance Criteria
 As a new/returning, I want to be able access the Virtualization, VMs vs Baremetal, Containerization vs Virtualization article 
 ### 1.3.1 User Story 1:
-As a user, student wants to access the Virtualization article from the footer links.
+As a user, student wants to be able to go to the specific article by clicking the heading of the articles
 ### Acceptance Criteria:
-The footer contains a section with links to the Virtualization article.
-Clicking the link takes the student to the article. 
+Each heading contains a href link to redirect user to the article selected
 
 ### 1.3.2 User Story 2:
 As a user, student wants to be able to see the main topics related to the Virtualization article like 'VMs vs Baremetal' and 'Containerization vs Virtualization'.
@@ -49,13 +48,12 @@ Main topics will have proper h1 headings to differentiate them from paragraph te
 ## 1.4 Epic 4 - Docker, WSL, Kubernetes vs Docker + Acceptance Criteria 
 As a new/returning, I want to be able access Docker, WSL, and Kubernetes vs Docker article 
 ### 1.4.1 User Story 1:
-As a user, student wants to understand the difference between kubernetes and docker to understand its differences. 
+As a user, student wants to view a comparison table image within the article for quick reference. 
 ### Acceptance Criteria:
-The Kubernetes vs Docker article will include a comparison table image highlighting key differences.
+The Kubernetes vs Docker article includes a comparison table highlighting key differences.
+The table is clearly formatted and easy to read on both desktop and mobile devices.
 
 ### 1.4.2 User Story 2:
-As a user, student wants to see a last updated section of the docker article page, so I can know when the article was modified. 
+As a user, student wants to see today's date on the website when opened. 
 ### Acceptance Criteria:
-A 'last updated' section is displayed at the end of the docker article.
-the section shows the date of the most recent update (e.g., 'last updated: October 2024')
-
+A date section will display at the top of each article 
