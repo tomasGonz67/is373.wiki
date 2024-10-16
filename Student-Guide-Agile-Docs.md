@@ -49,10 +49,9 @@ Main topics will have proper h1 headings to differentiate them from paragraph te
 ## 1.4 Epic 4 - Docker, WSL, Kubernetes vs Docker + Acceptance Criteria 
 As a new/returning, I want to be able access Docker, WSL, and Kubernetes vs Docker article 
 ### 1.4.1 User Story 1:
-As a user, student wants to view a comparison table image within the article for quick reference. 
+As a user, student wants to understand the difference between kubernetes and docker to understand its differences. 
 ### Acceptance Criteria:
-The Kubernetes vs Docker article includes a comparison table highlighting key differences.
-The table is clearly formatted and easy to read on both desktop and mobile devices.
+The Kubernetes vs Docker article will include a comparison table image highlighting key differences.
 
 ### 1.4.2 User Story 2:
 As a user, student wants to see a last updated section of the docker article page, so I can know when the article was modified. 
