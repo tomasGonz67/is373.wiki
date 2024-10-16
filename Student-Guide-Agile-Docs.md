@@ -11,9 +11,9 @@ Initiative Criteria: Stories from users below will get tested by playwright in o
 ## 1.1 Epic 1 - Kernel + Acceptance Criteria
 As a new/returning user, student wants to be able access Kernel article 
 ### 1.1.1 User Story 1 (https://github.com/tomasGonz67/is373/issues/19#issue-2590049683):
-As a user, student wants to be able to find the Kernel article from the home page.
+As a user, student wants to be able to find the Kernel article from the recent posts.
 ### Acceptance Criteria
-In the home page, top main bar, article titles appear as links that will redirect user to chosen Kernel article. 
+In the home page, left side section 'recent posts', article will display link that will redirect user to chosen Kernel article. 
 
 ### 1.1.2 User Story 2:
 As a user, student wants to be able to see next link article suggested at the end of the kernel article.
