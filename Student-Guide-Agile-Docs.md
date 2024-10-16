@@ -6,6 +6,8 @@ NJIT Freshman College Student. Passionate about computer cloud, but he/she does 
 ## 1.0 Initiative + Acceptance Criteria
 As beginner to cloud computing user, student wants to be able to access or visualize the beginner's student guide on how to use kernel, containerization, virtualization, VMs vs Baremetal, Containerization vs Virtualization, WSL, Kubernetes vs Docker, and Docker.
 
+Initiative Criteria: Stories from users below will get tested by playwright in order to ensure automated process works properly and features work along with it in order from github actions to get properly deployed. 
+
 ## 1.1 Epic 1 - Kernel + Acceptance Criteria
 As a new/returning user, student wants to be able access Kernel article 
 ### 1.1.1 User Story 1 (https://github.com/tomasGonz67/is373/issues/19#issue-2590049683):
