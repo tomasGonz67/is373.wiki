@@ -23,7 +23,7 @@ As a student, I want to access Kernel article and be able to navigate between th
 ### Acceptance Criteria
 The "Kernel" article is visible in recent posts and redirects to the Kernel page when clicked.
 
-### 1.1.2 User Story 2:
+### 1.1.2 User Story 2(https://github.com/tomasGonz67/is373/issues/64#issue-2596014066):
 As a student, I want to navigate from the Kernel article to the next and previous articles for a smooth learning experience.
 ### Acceptance Criteria:
 Links for the next ("Containerization") and previous ("Table of Contents") articles are visible and functional at the bottom of the Kernel page.
