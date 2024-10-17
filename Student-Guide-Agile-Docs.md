@@ -30,7 +30,7 @@ Links for the next ("Containerization") and previous ("Table of Contents") artic
 
 ## 1.2 Epic 2 - Containerization + Acceptance Criteria
 As a student, I want to be able to see the article header and be able to see the explanation of why containerization. 
-### 1.2.1 User Story 1:
+### 1.2.1 User Story 1(https://github.com/tomasGonz67/is373/issues/65#issue-2596015000):
 As a student, I want to ensure that the article provides an explanation of why containerization is important for software development.
 
 ### Acceptance Criteria:
