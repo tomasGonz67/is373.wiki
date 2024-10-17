@@ -1,35 +1,44 @@
 #Student Guide Agile Docs 
 
-## Persona
-NJIT Freshman College Student. Passionate about computer cloud, but he/she does not know from where to start. 
+## Persona - Scenario
+NJIT Freshman College Student. Passionate about computer cloud, but he/she does not know from where to start. As beginner to cloud computing user, student wants to be able to access or visualize the beginner's student guide on how to use kernel, containerization, virtualization, VMs vs Baremetal, Containerization vs Virtualization, WSL, Kubernetes vs Docker, and Docker.
 
-## 1.0 Initiative + Acceptance Criteria
-As beginner to cloud computing user, student wants to be able to access or visualize the beginner's student guide on how to use kernel, containerization, virtualization, VMs vs Baremetal, Containerization vs Virtualization, WSL, Kubernetes vs Docker, and Docker.
+Initiative: Ensure easy access and correct display of the homepage and key elements for students visiting the cloud computing guide.
 
-Initiative Criteria: Stories from users below will get tested by playwright in order to ensure automated process works properly and features work along with it in order from github actions to get properly deployed. 
+Epic: Verify the homepage link, page title, and article heading to confirm proper navigation and content display.
+
+User Story: As a student, I want to confirm that the homepage URL, title, and main article heading are correct so that I can quickly identify the website’s purpose.
+
+Acceptance Criteria:
+The homepage URL is correct (https://tomasgonz67.github.io/is373hexo/).
+The page title contains "Hexo".
+The article heading "Table of Contents" is visible.
+
 
 ## 1.1 Epic 1 - Kernel + Acceptance Criteria
-As a new/returning user, student wants to be able access Kernel article from the recent posts  
+As a student, I want to access Kernel article and be able to navigate between the articles. 
 ### 1.1.1 User Story 1 (https://github.com/tomasGonz67/is373/issues/19#issue-2590049683):
-As a user, student wants to be able to find the Kernel article from the home page.
+ As a student, I want to access the Kernel article from the recent posts section to understand the operating system's core.
+
 ### Acceptance Criteria
-In the home page, left side bar titled 'recent posts', article titles appear as links that will redirect user to chosen Kernel article. 
+The "Kernel" article is visible in recent posts and redirects to the Kernel page when clicked.
 
 ### 1.1.2 User Story 2:
-As a user, student wants to be able to access last and upcoming article viewed 
+As a student, I want to navigate from the Kernel article to the next and previous articles for a smooth learning experience.
 ### Acceptance Criteria:
-At the end of the pages, a link with the next article name such as "containerization" or "virtualization" will display at the end of it.
+Links for the next ("Containerization") and previous ("Table of Contents") articles are visible and functional at the bottom of the Kernel page.
 
 ## 1.2 Epic 2 - Containerization + Acceptance Criteria
-As a user, student wants to be able access Containerization article 
+As a student, I want to be able to see the article header and be able to see the explanation of why containerization. 
 ### 1.2.1 User Story 1:
-As a user, I want to be able to find the share the article on social media
+As a student, I want to ensure that the article provides an explanation of why containerization is important for software development.
+
 ### Acceptance Criteria:
-a 'share' button located at the end of each article will display 
-<a> link works properly and redirects user to chosen social media 
+The article has a section titled "Why Containerization?" that explains the benefits of containerization.
 
 ### 1.2.2 User Story 2:
 As a user, student wants to see the article content organized with proper headings.
+
 ### Acceptance Criteria:
 The Containerization article is broken into sections using H2 and H3 headings for readability. 
 
@@ -41,17 +50,17 @@ As a user, student wants to be able to go to the specific article by clicking th
 Each heading contains a href link to redirect user to the article selected
 
 ### 1.3.2 User Story 2:
-As a user, student wants to be able to see the main topics related to the Virtualization article like 'VMs vs Baremetal' and 'Containerization vs Virtualization'.
+As a student, I want to see a visible share button at the bottom of the article so I can share the content with others.
 ### Acceptance Criteria:
-Main topics will have proper h1 headings to differentiate them from paragraph texts for better visualization. 
+A share link is visible at the bottom of every article.
+Share link redirects user to the chosen social media to share the article. 
 
 ## 1.4 Epic 4 - Docker, WSL, Kubernetes vs Docker + Acceptance Criteria 
 As a new/returning, I want to be able access Docker, WSL, and Kubernetes vs Docker article 
 ### 1.4.1 User Story 1:
-As a user, student wants to view a comparison table image within the article for quick reference. 
+As a student, I want to ensure that the definition of virtualization is clear and visible at the top of the article. 
 ### Acceptance Criteria:
-The Kubernetes vs Docker article includes a comparison table highlighting key differences.
-The table is clearly formatted and easy to read on both desktop and mobile devices.
+The article includes a visible section titled "Definition" that defines containerization.
 
 ### 1.4.2 User Story 2:
 As a user, student wants to see today's date on the website when opened. 
