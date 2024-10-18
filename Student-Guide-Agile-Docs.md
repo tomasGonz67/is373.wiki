@@ -36,7 +36,7 @@ As a student, I want to ensure that the article provides an explanation of why c
 ### Acceptance Criteria:
 The article has a section titled "Why Containerization?" that explains the benefits of containerization.
 
-### 1.2.2 User Story 2:
+### 1.2.2 User Story 2(https://github.com/tomasGonz67/is373/issues/66#issue-2596015916):
 As a user, student wants to see the article content organized with proper headings.
 
 ### Acceptance Criteria:
