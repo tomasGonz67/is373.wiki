@@ -62,7 +62,7 @@ As a student, I want to ensure that the definition of virtualization is clear an
 ### Acceptance Criteria:
 The article includes a visible section titled "Definition" that defines containerization.
 
-### 1.4.2 User Story 2:
+### 1.4.2 User Story 2(https://github.com/tomasGonz67/is373/issues/70#issue-2596021683):
 As a user, student wants to see today's date on the website when opened. 
 ### Acceptance Criteria:
 A date section will display at the top of each article 
