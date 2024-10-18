@@ -57,7 +57,7 @@ Share link redirects user to the chosen social media to share the article.
 
 ## 1.4 Epic 4 - Docker, WSL, Kubernetes vs Docker + Acceptance Criteria 
 As a new/returning, I want to be able access Docker, WSL, and Kubernetes vs Docker article 
-### 1.4.1 User Story 1:
+### 1.4.1 User Story 1(https://github.com/tomasGonz67/is373/issues/69#issue-2596020753):
 As a student, I want to ensure that the definition of virtualization is clear and visible at the top of the article. 
 ### Acceptance Criteria:
 The article includes a visible section titled "Definition" that defines containerization.
