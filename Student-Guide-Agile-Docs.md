@@ -1,4 +1,3 @@
-#Student Guide Agile Docs 
 
 ## Persona - Scenario
 NJIT Freshman College Student. Passionate about computer cloud, but he/she does not know from where to start. As beginner to cloud computing user, student wants to be able to access or visualize the beginner's student guide on how to use kernel, containerization, virtualization, VMs vs Baremetal, Containerization vs Virtualization, WSL, Kubernetes vs Docker, and Docker.
