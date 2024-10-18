@@ -44,7 +44,7 @@ The Containerization article is broken into sections using H2 and H3 headings fo
 
 ## 1.3 Epic 3 - Virtualization, VMs vs Baremetal, Containerization vs Virtualization + Acceptance Criteria
 As a new/returning, I want to be able access the Virtualization, VMs vs Baremetal, Containerization vs Virtualization article 
-### 1.3.1 User Story 1:
+### 1.3.1 User Story 1(https://github.com/tomasGonz67/is373/issues/67#issue-2596017761):
 As a user, student wants to be able to go to the specific article by clicking the heading of the articles
 ### Acceptance Criteria:
 Each heading contains a href link to redirect user to the article selected
