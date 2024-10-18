@@ -49,7 +49,7 @@ As a user, student wants to be able to go to the specific article by clicking th
 ### Acceptance Criteria:
 Each heading contains a href link to redirect user to the article selected
 
-### 1.3.2 User Story 2:
+### 1.3.2 User Story 2(https://github.com/tomasGonz67/is373/issues/68#issue-2596019143):
 As a student, I want to see a visible share button at the bottom of the article so I can share the content with others.
 ### Acceptance Criteria:
 A share link is visible at the bottom of every article.
