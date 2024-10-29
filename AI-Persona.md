@@ -10,5 +10,5 @@ Alex is a sophomore student at NJIT studying computer science. He’s got a good
 ### Problem
 Alex feels lost when it comes to understanding AI. He can follow some discussions but realizes he’s missing a lot of the bigger picture. He’s been trying to find reliable, beginner-friendly resources that can break down what AI is, how it works, and what it’s actually used for without requiring him to be an AI expert. He’s looking for a good starting point that’s more useful than just a quick Google search but doesn’t demand any serious AI knowledge to get into.
 
-### Feature Value:
+### Feature Value
 Our website could be the perfect intro-to-AI hub, designed to break down general AI topics making it clear, simple, and easy to follow. We’d offer articles that cover the basics. This way, Alex can get a solid overview without feeling overwhelmed by too much techy stuff.
